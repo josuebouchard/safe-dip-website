@@ -62,7 +62,7 @@ What has been spent on the prototype so far. Parts sold in packs are counted at 
 | Ethernet Module | W5500 Ethernet LAN Module | 2 | \$12.99 |
 | E-Stop | Red Mushroom Emergency Stop | 1 | \$9.99 |
 | Power Supply (12 V) | ALITOVE Power Supply | 1 | \$14.00 |
-| Buck Converter | LM2596 DC-DC Buck Converter | 3 | \$13.99 |
+| Buck Converter | ZX-052 V2.0 DC-DC Buck Converter (LM2596) | 3 | \$13.99 |
 | Electromagnet | Electromagnet Solenoid BM-P 80-38 | 1 | \$44.98 |
 | Shaft Coupler | Shaft Coupler (6.35 × 8 mm) | 2 | \$11.99 |
 | Limit Switch | HiLetgo KW12-3 Micro Limit Switch | 10 | \$5.99 |
@@ -110,7 +110,7 @@ The parts used in the final design, each at the cost of the quantity used.
 | Ethernet Module | W5500 Ethernet LAN Module | 1 | \$6.50 |
 | E-Stop | Red Mushroom Emergency Stop | 1 | \$9.99 |
 | Power Supply (12 V) | ALITOVE Power Supply | 1 | \$14.00 |
-| Buck Converter | LM2596 DC-DC Buck Converter | 1 | \$4.67 |
+| Buck Converter | ZX-052 V2.0 DC-DC Buck Converter (LM2596) | 1 | \$4.67 |
 | Electromagnet | Electromagnet Solenoid BM-P 80-38 | 1 | \$44.98 |
 | Shaft Coupler | Shaft Coupler (6.35 × 8 mm) | 2 | \$11.99 |
 | Limit Switch | HiLetgo KW12-3 Micro Limit Switch | 2 | \$1.20 |
