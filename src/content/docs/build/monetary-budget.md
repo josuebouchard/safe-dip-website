@@ -77,6 +77,8 @@ What has been spent on the prototype so far. Parts sold in packs are counted at 
 | Wires | 18 AWG 2-Conductor Wire, 100 ft | 1 | \$12.29 |
 | Heat Shrink | Eventronic Heat-Shrink Tubing 2:1 | 560 | \$6.99 |
 | Fuse Holder | FEBRYTOLD 0-Gauge Inline Fuse Holder | 2 | \$8.49 |
+| Fuse Holder | Nilight NI-FH01 Inline Fuse Holder, 14 AWG, ATC/ATO | 10 | \$9.55 |
+| Fuses | ZIMTO Blade Fuse Assortment Kit, 120 pieces | 120 | \$9.99 |
 | Resistor Kit | Upvivi Resistor Assortment Kit | 1 | \$6.99 |
 | T-Nuts | 4040 Series T-Sliding Nuts | 15 | \$9.99 |
 | Bolt and Nut Kit | M5 Screw and Nut Kit | 1 | \$16.99 |
@@ -93,7 +95,7 @@ What has been spent on the prototype so far. Parts sold in packs are counted at 
 | PLA Filament | PLA 3D Printer Filament Spool | 4 | \$53.96 |
 | Aluminum Beams | 4040 T-Slot Aluminum Profile 1000 mm | 4 | \$80.00 |
 
-**Total spent (before tax): \$791.22**
+**Total spent (before tax): \$810.76**
 
 ## Cost of the Final Design
 
@@ -121,7 +123,8 @@ The parts used in the final design, each at the cost of the quantity used.
 | Flyback Diode | BOJACK 1N4007 Rectifier Diode | 1 | \$0.05 |
 | Wires | 18 AWG 2-Conductor Wire, 100 ft | 1 | \$12.29 |
 | Heat Shrink | Eventronic Heat-Shrink Tubing 2:1 | 1 | \$6.99 |
-| Fuse Holder | FEBRYTOLD 0-Gauge Inline Fuse Holder | 1 | \$4.25 |
+| Fuse Holder | Nilight NI-FH01 Inline Fuse Holder, 14 AWG, ATC/ATO | 3 | \$2.87 |
+| Fuses | ZIMTO Blade Fuse Assortment Kit (10 A, 3 A, and 2 A used) | 3 | \$0.25 |
 | Bolt and Nut Kit | M5 Screw and Nut Kit | 1 | \$16.99 |
 | Relay | DC 5V One-Channel Relay Module | 3 | \$3.60 |
 | Motor Mounting | NEMA 23 Steel Mounting Bracket | 4 | \$11.99 |
@@ -135,4 +138,4 @@ The parts used in the final design, each at the cost of the quantity used.
 | PLA Filament | PLA 3D Printer Filament Spool | 4 | \$53.96 |
 | Aluminum Beams | 4040 T-Slot Aluminum Profile 1000 mm | 4 | \$80.00 |
 
-**Total (before tax): \$705.88**
+**Total (before tax): \$704.75**
