@@ -5,7 +5,8 @@ import { Image } from 'astro:assets';
 import josue from '../assets/team/josue.jpg';
 import adriano from '../assets/team/adriano.jpg';
 import hotDipStation from '../assets/problem/hot-dip-station.jpg';
-import cadPerspective from '../assets/proposal/cad/cad-perspective.png';
+import cadPerspective from '../assets/build/cad/assembly-perspective.png';
+import cadFront from '../assets/build/cad/assembly-front.png';
 ---
 
 <StarlightPage
@@ -126,17 +127,25 @@ import cadPerspective from '../assets/proposal/cad/cad-perspective.png';
 			</ol>
 
 			<figure class="figure">
-				<Image
-					src={cadPerspective}
-					alt="CAD render of the Safe Dip two-axis Cartesian gantry, showing the horizontal beam, vertical assembly, and dipping station"
-					widths={[640, 960, 1280]}
-					sizes="(min-width: 60rem) 56rem, 92vw"
-				/>
+				<div class="cad-views">
+					<Image
+						src={cadPerspective}
+						alt="Perspective CAD render of the Safe Dip prototype as built: aluminum frame, two horizontal rails, carriage plate, and vertical assembly with its leadscrew and magnet holder"
+						widths={[480, 720, 960]}
+						sizes="(min-width: 40rem) 29rem, 92vw"
+					/>
+					<Image
+						src={cadFront}
+						alt="Front CAD render of the Safe Dip prototype as built"
+						widths={[480, 720, 960]}
+						sizes="(min-width: 40rem) 27rem, 92vw"
+					/>
+				</div>
 				<figcaption>
-					The proposed design: a two-axis Cartesian gantry that carries the part
-					between the input station, the dipping bath, and the output station.
-					See <a href="/proposal/cad/">CAD Drawings &amp; Renderings</a> for
-					dimensions and further views.
+					The design as built, in perspective and front views: a two-axis Cartesian
+					gantry that carries the part horizontally and lowers it with a leadscrew.
+					See <a href="/build/cad/">CAD Drawings &amp; Renderings</a> for dimensions
+					and the printed parts.
 				</figcaption>
 			</figure>
 
@@ -355,6 +364,24 @@ import cadPerspective from '../assets/proposal/cad/cad-perspective.png';
 		border-radius: 0.5rem;
 		border: 1px solid var(--sl-color-gray-5);
 		background: var(--sl-color-bg-nav);
+	}
+	/* Column widths follow each render's aspect ratio, so both are the same height. */
+	.cad-views {
+		display: grid;
+		grid-template-columns: 0.8655fr 0.7965fr;
+		gap: 0.75rem;
+		align-items: start;
+	}
+	/* The renders have a white background; keep the frame white around them. */
+	.figure .cad-views :global(img) {
+		margin: 0;
+		padding: 0.5rem;
+		background: #fff;
+	}
+	@media (max-width: 40rem) {
+		.cad-views {
+			grid-template-columns: 1fr;
+		}
 	}
 	.figure figcaption {
 		margin-top: 0.65rem;
